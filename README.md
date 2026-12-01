@@ -1,9 +1,10 @@
 <div align="center">
   <h1>👋 ¡Hola! Soy Dylan Ezequiel Husak</h1>
-  <p>🚀 Estudiante de Desarrollo Web & Entusiasta de la Inteligencia Artificial</p>
-  
+  <p><b>Desarrollador Web Junior · Front-End</b></p>
+  <p>📍 Pilar, Buenos Aires, Argentina</p>
+
   <p>
-    <a href="https://www.linkedin.com/in/dylan-ezequiel-husak/" target="_blank" style="margin: 0 10px;">
+    <a href="https://www.linkedin.com/in/dylan-ezequiel-husak/" target="_blank">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="35" alt="LinkedIn" />
     </a>
   </p>
@@ -11,91 +12,61 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📖 Sobre Mí
+## 📖 Sobre mí
 
-Actualmente me encuentro capacitándome en el **Curso de Programación e Inteligencia Artificial**, dictado por **Plataforma 5** y financiado por la **Fundación Ayudar a Soñar**.
+Soy programador web junior. Terminé el **Curso de Programación Web de Plataforma 5**, financiado por la **Fundación Ayudar a Soñar**, y busco mi primera oportunidad en desarrollo web.
 
-Mi objetivo es desarrollar habilidades sólidas en el desarrollo frontend y apoyarme en herramientas de Inteligencia Artificial para acelerar mi aprendizaje y optimizar mi código.
+Estoy por comenzar el **Profesorado en Informática en la UNIPE** para seguir formándome en programación y fundamentos de la informática. Vengo de entornos operativos de alto ritmo, donde desarrollé precisión, orden y trabajo bajo presión.
 
-* 🏫 **Institución:** Plataforma 5
-* 💡 **Sponsor:** Fundación Ayudar a Soñar
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🛠️ Tecnologías Aprendidas & Herramientas
-
-<details>
-  <summary><b>📄 HTML5</b></summary>
-  <br />
-  <table>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="50" height="50" alt="HTML5" />
-      </td>
-      <td>
-        Estructuración web moderna mediante etiquetas semánticas y buenas prácticas.
-      </td>
-    </tr>
-  </table>
-</details>
-
-<details>
-  <summary><b>🎨 CSS3</b></summary>
-  <br />
-  <table>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="50" height="50" alt="CSS3" />
-      </td>
-      <td>
-        Estilos, maquetación y diseño responsivo para adaptar páginas web a pantallas de celulares y escritorio.
-      </td>
-    </tr>
-  </table>
-</details>
-
-<details>
-  <summary><b>🐙 Git & GitHub</b></summary>
-  <br />
-  <table>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="50" height="50" alt="Git" />
-      </td>
-      <td>
-        Control de versiones, gestión de repositorios y subida de proyectos a la web.
-      </td>
-    </tr>
-  </table>
-</details>
-
-<details>
-  <summary><b>🤖 Gemini (Asistente de Programación)</b></summary>
-  <br />
-  <table>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://user-images.githubusercontent.com/14232560/203496092-23c34a2e-5034-4bc6-bf75-0e62057d1952.png" width="50" height="50" alt="Gemini" />
-      </td>
-      <td>
-        Uso de Gemini como asistente para resolver dudas, depurar errores y mejorar el flujo de desarrollo.
-      </td>
-    </tr>
-  </table>
-</details>
+Aprendo rápido, me gusta resolver problemas con lógica y código, y uso herramientas de IA como apoyo para aprender y depurar errores.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📈 Estado de mi Aprendizaje
+## 🛠️ Tecnologías y herramientas
 
-- [x] **Agosto:** Fundamentos de HTML5 y CSS3 con desafíos de maquetación. 🏁
-- [x] **Git & GitHub:** Manejo de repositorios y control de versiones. 🐙
-- [x] **Asistencia con IA:** Integración de Gemini como apoyo en la resolución de problemas de código. 🤖
-- [ ] **Proyectos e Integraciones:** Desarrollo de sitios web completos y lógica de programación. 💻
-- [ ] **Graduación:** Entrega del proyecto final. 🎓
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="45" alt="HTML5" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="45" alt="CSS3" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="45" alt="JavaScript" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="45" alt="React" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="45" alt="Git" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="45" alt="GitHub" />
+</p>
 
-<br>
+| Tecnología | Qué hago con ella |
+|---|---|
+| **HTML5** | Estructuración web con etiquetas semánticas y buenas prácticas. |
+| **CSS3** | Estilos, maquetación y diseño responsivo para celulares y escritorio. |
+| **JavaScript** | Lógica de programación e interactividad en páginas web. |
+| **React.js** | 📚 En aprendizaje. |
+| **Git & GitHub** | Control de versiones, gestión de repositorios y publicación de proyectos. |
 
-<div align="center">
-  <sub>Organizado por <b>Fundación Ayudar a Soñar</b> & <b>Plataforma 5</b> ✨</sub>
-</div>
+🌐 **Idiomas:** inglés técnico escrito (lectura de documentación y escritura técnica).
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 💻 Proyectos
+
+Acá están los proyectos que desarrollé durante el curso de Programación Web de Plataforma 5. Podés encontrarlos en mis repositorios y entrar a cada uno para ver el código.
+
+<!--
+  Cuando tengas los nombres, reemplazá este comentario por una lista así:
+
+  - **[Nombre del proyecto](https://github.com/husakdylan/nombre-del-repo)** — una línea de qué hace. `HTML5` `CSS3` `JavaScript`
+-->
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 📈 Estado de mi aprendizaje
+
+- [x] **HTML5 y CSS3:** fundamentos y desafíos de maquetación. 🏁
+- [x] **JavaScript:** lógica de programación y desarrollo web. ⚙️
+- [x] **Git & GitHub:** repositorios y control de versiones. 🐙
+- [x] **Curso de Programación Web (Plataforma 5):** finalizado. 🎓
+- [ ] **React.js:** aprendiendo y practicando. ⚛️
+- [ ] **Profesorado en Informática (UNIPE):** próximo a comenzar. 📚
