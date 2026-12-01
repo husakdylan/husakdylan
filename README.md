@@ -52,13 +52,14 @@ Aprendo rápido, me gusta resolver problemas con lógica y código, y uso herram
 
 ## 💻 Proyectos
 
-Acá están los proyectos que desarrollé durante el curso de Programación Web de Plataforma 5. Podés encontrarlos en mis repositorios y entrar a cada uno para ver el código.
+Proyectos que desarrollé durante el curso de Programación Web de Plataforma 5, hechos con `HTML5`, `CSS3` y `JavaScript`:
 
-<!--
-  Cuando tengas los nombres, reemplazá este comentario por una lista así:
-
-  - **[Nombre del proyecto](https://github.com/husakdylan/nombre-del-repo)** — una línea de qué hace. `HTML5` `CSS3` `JavaScript`
--->
+| Proyecto | Descripción |
+|---|---|
+| 🌦️ [**weather-channel**](https://github.com/husakdylan/weather-channel) | Página del clima con HTML, CSS y JavaScript. |
+| ✅ [**To_do_list**](https://github.com/husakdylan/To_do_list) | Lista de tareas interactiva con JavaScript. |
+| 🎨 [**color_game**](https://github.com/husakdylan/color_game) | Juego de colores con JavaScript. |
+| 🧩 [**Desafio_4**](https://github.com/husakdylan/Desafio_4) | Desafío práctico del curso. |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -70,3 +71,9 @@ Acá están los proyectos que desarrollé durante el curso de Programación Web 
 - [x] **Curso de Programación Web (Plataforma 5):** finalizado. 🎓
 - [ ] **React.js:** aprendiendo y practicando. ⚛️
 - [ ] **Profesorado en Informática (UNIPE):** próximo a comenzar. 📚
+
+<br>
+
+<div align="center">
+  <sub>Curso organizado por <b>Plataforma 5</b> y financiado por la <b>Fundación Ayudar a Soñar</b> ✨</sub>
+</div>
